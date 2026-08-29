@@ -14,5 +14,5 @@ Use subject to the license terms packaged with the release DMG and release notes
 
 ## Related
 
-- [CHANGELOG](../CHANGELOG.md)
+- [CHANGELOG](https://github.com/roto31/CloudUnhideWatcher/blob/main/CHANGELOG.md)
 - [GitHub Releases](https://github.com/roto31/CloudUnhideWatcher/releases)

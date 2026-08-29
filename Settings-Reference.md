@@ -37,7 +37,7 @@ The monitor has no iCloud paths. Unless **Local hidden files → Continuously mo
 
 ## Local hidden files (non-iCloud)
 
-**Opt-in extension (v1.3.0+).** Default **off** so iCloud-only users see no change. Does not replace [iCloud Tools](icloud-tools.md) for `Desktop - hostname` / `Documents - hostname` folders.
+**Opt-in extension (v1.3.0+).** Default **off** so iCloud-only users see no change. Does not replace [iCloud Tools](iCloud-Tools) for `Desktop - hostname` / `Documents - hostname` folders.
 
 | Control | Default | What it does | How it affects the app |
 |---------|---------|--------------|------------------------|
@@ -46,7 +46,7 @@ The monitor has no iCloud paths. Unless **Local hidden files → Continuously mo
 | **Continuously monitor selected local folders** | Off | Adds saved local paths to the same FSEvents stream as iCloud roots. | **Off:** Local folders are **not** watched in the background; **Scan Now** still scans iCloud only. Use **Local Tools** menu for on-demand diagnose/scan/apply. **On:** `mergedWatchPaths()` includes local paths → FSEvents + **Scan Now** + debounced rescans cover those folders too. Requires **Assist** on. |
 | *(caption)* FDA reminder | — | Informational only. | Some paths (e.g. protected subtrees) still need **Full Disk Access** — same as iCloud. |
 
-**Eligibility** for local restore matches iCloud: regular files and folders only — not dotfiles, `.icloud` placeholders, or protected names (`.DS_Store`, `.Trash`, etc.). See [Local hidden files](local-hidden-files.md).
+**Eligibility** for local restore matches iCloud: regular files and folders only — not dotfiles, `.icloud` placeholders, or protected names (`.DS_Store`, `.Trash`, etc.). See [Local hidden files](Local-Hidden-Files).
 
 **Example in screenshot:** `/Users/alex/Downloads` — a fictional path showing how one local folder appears in the list.
 
@@ -74,7 +74,7 @@ These controls do not change watch behavior; they help you grant **Full Disk Acc
 | **Reveal CloudUnhideWatcher in Finder** | Finder with `/Applications/CloudUnhideWatcher.app` selected — drag into FDA **+** list. |
 | **Installed at:** | Read-only install path from `AppIdentity.installedPath`. |
 
-Without FDA, permission probe fails, the status line shows **Enable CloudUnhideWatcher in Full Disk Access**, and scans may not reach iCloud-synced content. See [Getting Started](getting-started.md).
+Without FDA, permission probe fails, the status line shows **Enable CloudUnhideWatcher in Full Disk Access**, and scans may not reach iCloud-synced content. See [Getting Started](Getting-Started).
 
 ---
 
@@ -121,14 +121,14 @@ flowchart TD
 | Heavy iCloud sync / many files | Increase debounce to **2.5–3.0 s** to reduce scan churn |
 | Need fastest unhide | Lower debounce toward **0.5 s**; latency **0.5 s** (more CPU) |
 | Local project folder only | Enable local assist, add folder, turn **continuous** on; optionally turn off unused iCloud side |
-| Troubleshooting | File logging **on**; use **Open Log in Finder** and [iCloud Tools → Diagnose](icloud-tools.md) |
+| Troubleshooting | File logging **on**; use **Open Log in Finder** and [iCloud Tools → Diagnose](iCloud-Tools) |
 
 ---
 
 ## Related
 
-- [Operator Guide](operator-guide.md) — menu bar and operational workflows
-- [Menu Bar Navigation](navigation.md) — opening Settings and shortcuts
-- [Local hidden files](local-hidden-files.md) — local assist architecture and Local Tools
-- [Toolkit Reports & Dialogs](toolkit-reports-and-dialogs.md) — maintenance result sheets (not Settings)
-- [Troubleshooting](troubleshooting.md) — FDA, re-hide loops, conflicts
+- [Operator Guide](Operator-Guide) — menu bar and operational workflows
+- [Menu Bar Navigation](Menu-Bar-Navigation) — opening Settings and shortcuts
+- [Local hidden files](Local-Hidden-Files) — local assist architecture and Local Tools
+- [Toolkit Reports & Dialogs](Toolkit-Reports-and-Dialogs) — maintenance result sheets (not Settings)
+- [Troubleshooting](Troubleshooting) — FDA, re-hide loops, conflicts

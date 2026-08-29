@@ -16,7 +16,7 @@ flowchart TD
   D --> H[Verify after 1–2 days]
 ```
 
-See [Process Flows](process-flows.md) for full diagrams.
+See [Process Flows](Process-Flows) for full diagrams.
 
 ## Files keep re-hiding
 
@@ -36,7 +36,7 @@ bash "${TOOLKIT}" diagnose
 bash "${TOOLKIT}" report    # diagnose + scan
 ```
 
-The report checks install path, FDA/CloudDocs access, hidden watch roots, hidden files, conflict folders, and log contention. Output is saved under `~/Library/Logs/CloudUnhideWatcher/`. See [fictional sample output](toolkit-reports-and-dialogs.md#sample-toolkit-reports-fictional).
+The report checks install path, FDA/CloudDocs access, hidden watch roots, hidden files, conflict folders, and log contention. Output is saved under `~/Library/Logs/CloudUnhideWatcher/`. See [fictional sample output](Toolkit-Reports-and-Dialogs#sample-toolkit-reports-fictional).
 
 ### 2. Check for conflict folders
 
@@ -45,7 +45,7 @@ Look for folders named like:
 - `Desktop - <hostname>`
 - `Documents - <hostname>`
 
-These indicate multi-Mac iCloud Desktop & Documents conflicts. Use [iCloud Tools](icloud-tools.md) to preview and merge.
+These indicate multi-Mac iCloud Desktop & Documents conflicts. Use [iCloud Tools](iCloud-Tools) to preview and merge.
 
 ### 3. Merge conflict folders
 
@@ -54,7 +54,7 @@ These indicate multi-Mac iCloud Desktop & Documents conflicts. Use [iCloud Tools
 | **Scan** | Lists UNIQUE / IDENTICAL / DIFFERS; moves nothing |
 | **Apply** | Moves UNIQUE files only; never overwrites live files |
 | **Verify** | Compares conflict folders to saved snapshot; detects regrowth |
-| **Resolve** | Interactive Terminal session for DIFFERS files — see [Toolkit Reports & Dialogs](toolkit-reports-and-dialogs.md#resolve-conflicting-files--confirmation) if Terminal automation fails |
+| **Resolve** | Interactive Terminal session for DIFFERS files — see [Toolkit Reports & Dialogs](Toolkit-Reports-and-Dialogs#resolve-conflicting-files--confirmation) if Terminal automation fails |
 
 The toolkit **never deletes** conflict folders automatically. **Apply** never overwrites existing live files. Run **Verify** again after a day or two; **REGROWN** means another Mac is still writing into the conflict copy — repeat on **each Mac** on the same iCloud account.
 
@@ -84,7 +84,7 @@ bash "${TOOLKIT}" report --paths-file ~/my-local-paths.txt
 | Dotfiles still hidden | By design | Do not expect restore — rename manually if needed |
 | `.hidden` manifest reported | Legacy Unix hide list | Edit manifest manually — app does not modify it |
 
-See [Local hidden files](local-hidden-files.md) and [Process Flows — Local assist](process-flows.md#local-hidden-file-assist-v130).
+See [Local hidden files](Local-Hidden-Files) and [Process Flows — Local assist](Process-Flows#local-hidden-file-assist-v130).
 
 ## Full Disk Access issues
 
@@ -111,7 +111,7 @@ The app rescans the full tree on coalesced FSEvents. Very large folders with fre
 
 ## Related
 
-- [Process Flows](process-flows.md)
-- [iCloud Tools](icloud-tools.md)
-- [Getting Started](getting-started.md)
-- [Operator Guide](operator-guide.md)
+- [Process Flows](Process-Flows)
+- [iCloud Tools](iCloud-Tools)
+- [Getting Started](Getting-Started)
+- [Operator Guide](Operator-Guide)

@@ -47,7 +47,7 @@ This feature does **not**:
 
 - Rename or un-hide dotfiles (`.git`, `.env`, etc.) — those are intentionally hidden by convention
 - Repair `.hidden` manifest files (diagnose **detects** them; edit manually)
-- Merge iCloud conflict folders — use [iCloud Tools](icloud-tools.md) instead
+- Merge iCloud conflict folders — use [iCloud Tools](iCloud-Tools) instead
 - Watch `/System`, `/Library`, `/Applications`, or your entire home folder
 
 ## iCloud vs local — decision flow
@@ -66,7 +66,7 @@ flowchart TD
 
 ## Settings
 
-See **[Settings Reference](settings.md)** for the full control list. Summary:
+See **[Settings Reference](Settings-Reference)** for the full control list. Summary:
 
 iCloud Desktop/Documents monitoring is unchanged and remains on by default.
 
@@ -189,8 +189,8 @@ Some local paths may require **Full Disk Access** for CloudUnhideWatcher — sam
 
 ## Related
 
-- [Menu Bar Navigation — Local Tools](navigation.md#local-tools-submenu)
-- [Process Flows — Local Hidden File Assist](process-flows.md#local-hidden-file-assist-v130)
-- [iCloud Tools](icloud-tools.md) — conflict folders and iCloud-specific diagnose
-- [Troubleshooting — local paths](troubleshooting.md#local-non-icloud-hidden-files)
-- [Architecture](architecture.md)
+- [Menu Bar Navigation — Local Tools](Menu-Bar-Navigation#local-tools-submenu)
+- [Process Flows — Local Hidden File Assist](Process-Flows#local-hidden-file-assist-v130)
+- [iCloud Tools](iCloud-Tools) — conflict folders and iCloud-specific diagnose
+- [Troubleshooting — local paths](Troubleshooting#local-non-icloud-hidden-files)
+- [Architecture](Architecture)

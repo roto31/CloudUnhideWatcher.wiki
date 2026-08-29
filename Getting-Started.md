@@ -58,10 +58,10 @@ Press **⌘?** or open **Help → Search Help…** from the menu bar. Type plain
 
 After permissions are granted:
 
-- Menu bar shows status (idle, restored N files, paused, or permission warning) — see [Menu Bar Navigation](navigation.md)
+- Menu bar shows status (idle, restored N files, paused, or permission warning) — see [Menu Bar Navigation](Menu-Bar-Navigation)
 - The app watches Desktop and Documents automatically
 - Use **Scan Now** for an immediate full scan
-- Open **Settings…** (⌘,) — see [Settings Reference](settings.md) for every control
+- Open **Settings…** (⌘,) — see [Settings Reference](Settings-Reference) for every control
 
 ### Optional: local hidden files (v1.3.0+)
 
@@ -72,7 +72,7 @@ For files hidden **outside** iCloud Desktop/Documents (e.g. a project folder):
 3. Use **Local Tools** → **Diagnose** or **Full Local Report**
 4. Optionally enable **Continuously monitor selected local folders** for background FSEvents
 
-See [Local hidden files](local-hidden-files.md) and [Process Flows](process-flows.md#local-hidden-file-assist-v130).
+See [Local hidden files](Local-Hidden-Files) and [Process Flows](Process-Flows#local-hidden-file-assist-v130).
 
 ## Launch at login
 
@@ -86,9 +86,9 @@ In **Settings → General**, enable **Launch at Login** so the watcher starts af
 
 ## Next steps
 
-- [Menu Bar Navigation](navigation.md) — screenshots and every menu item
-- [Operator Guide](operator-guide.md) — day-to-day use
-- [Process Flows](process-flows.md) — diagrams of restore and diagnose flows
-- [Local hidden files](local-hidden-files.md) — opt-in non-iCloud folders
-- [Troubleshooting](troubleshooting.md) — if files keep re-hiding
-- [iCloud Tools](icloud-tools.md) — diagnose and merge conflict folders
+- [Menu Bar Navigation](Menu-Bar-Navigation) — screenshots and every menu item
+- [Operator Guide](Operator-Guide) — day-to-day use
+- [Process Flows](Process-Flows) — diagrams of restore and diagnose flows
+- [Local hidden files](Local-Hidden-Files) — opt-in non-iCloud folders
+- [Troubleshooting](Troubleshooting) — if files keep re-hiding
+- [iCloud Tools](iCloud-Tools) — diagnose and merge conflict folders

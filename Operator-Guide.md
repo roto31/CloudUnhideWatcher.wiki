@@ -1,8 +1,8 @@
 # Operator Guide
 
-For screenshots and a full menu walkthrough, see **[Menu Bar Navigation](navigation.md)**.
+For screenshots and a full menu walkthrough, see **[Menu Bar Navigation](Menu-Bar-Navigation)**.
 
-For **every Settings control**, defaults, and how each option changes runtime behavior, see **[Settings Reference](settings.md)**.
+For **every Settings control**, defaults, and how each option changes runtime behavior, see **[Settings Reference](Settings-Reference)**.
 
 ## Menu bar
 
@@ -18,12 +18,12 @@ Click the eye icon in the menu bar:
 | **Local Tools** | Local hidden-file toolkit (when enabled in Settings) |
 | **Pause Monitoring** | Stop FSEvents without quitting |
 | **Enable CloudUnhideWatcher in Full Disk Access…** | Opens Privacy & Security (when access denied) |
-| **Settings…** (⌘,) | Preferences window — see [Settings Reference](settings.md) |
+| **Settings…** (⌘,) | Preferences window — see [Settings Reference](Settings-Reference) |
 | **Quit** | Exit the app |
 
 ## Settings (summary)
 
-Open **Settings…** (⌘,). Full documentation: **[Settings Reference](settings.md)**.
+Open **Settings…** (⌘,). Full documentation: **[Settings Reference](Settings-Reference)**.
 
 ![Settings — Monitoring and local folders](images/settings-window-monitoring-local.jpg)
 
@@ -32,7 +32,7 @@ Open **Settings…** (⌘,). Full documentation: **[Settings Reference](settings
 | Section | Purpose |
 |---------|---------|
 | **Monitoring** | iCloud Desktop/Documents toggles, scan debounce, FSEvents latency |
-| **Local hidden files** | Opt-in non-iCloud folders (v1.3.0+) — see [Local hidden files](local-hidden-files.md) |
+| **Local hidden files** | Opt-in non-iCloud folders (v1.3.0+) — see [Local hidden files](Local-Hidden-Files) |
 | **Logging** | File log at `~/Library/Logs/icloud-unhide-watcher.log` |
 | **Privacy & Permissions** | FDA shortcuts and install path |
 | **General** | Launch at Login, version string |
@@ -43,13 +43,13 @@ Open **Settings…** (⌘,). Full documentation: **[Settings Reference](settings
 
 The **iCloud Tools** submenu runs maintenance scripts bundled inside the app. Reports are saved under `~/Library/Logs/CloudUnhideWatcher/`.
 
-See [Menu Bar Navigation](navigation.md#icloud-tools-submenu) and [iCloud Tools](icloud-tools.md) for each menu item and toolkit command.
+See [Menu Bar Navigation](Menu-Bar-Navigation#icloud-tools-submenu) and [iCloud Tools](iCloud-Tools) for each menu item and toolkit command.
 
 ## Local Tools (optional)
 
 When **Assist with local hidden files** is enabled in Settings, the **Local Tools** submenu runs `local_hidden_toolkit.sh` for folders outside iCloud Desktop/Documents.
 
-See [Local hidden files](local-hidden-files.md), [Menu Bar Navigation — Local Tools](navigation.md#local-tools-submenu), and [Process Flows — Local assist](process-flows.md#local-hidden-file-assist-v130).
+See [Local hidden files](Local-Hidden-Files), [Menu Bar Navigation — Local Tools](Menu-Bar-Navigation#local-tools-submenu), and [Process Flows — Local assist](Process-Flows#local-hidden-file-assist-v130).
 
 ## What gets unhidden
 
@@ -83,9 +83,9 @@ After deploying the profile, users should not need the FDA setup wizard. Re-depl
 
 ## Related
 
-- [Settings Reference](settings.md) — complete Settings documentation
-- [Menu Bar Navigation](navigation.md)
-- [Local hidden files](local-hidden-files.md)
-- [Getting Started](getting-started.md)
-- [Troubleshooting](troubleshooting.md)
-- [Architecture](architecture.md)
+- [Settings Reference](Settings-Reference) — complete Settings documentation
+- [Menu Bar Navigation](Menu-Bar-Navigation)
+- [Local hidden files](Local-Hidden-Files)
+- [Getting Started](Getting-Started)
+- [Troubleshooting](Troubleshooting)
+- [Architecture](Architecture)

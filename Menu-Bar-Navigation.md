@@ -15,7 +15,7 @@ CloudUnhideWatcher runs as a **menu bar only** app (no Dock icon). Click the **e
 | **iCloud Tools** | → | Submenu — advanced toolkit commands (hidden until enabled). | Submenu (below). |
 | **Local Tools** | → | Submenu — **local hidden file** toolkit (when feature is enabled in your build). | Submenu (below). |
 | **Enable CloudUnhideWatcher in Full Disk Access…** | — | Shown when CloudDocs paths are not readable. | **System Settings → Privacy & Security → Full Disk Access**. |
-| **Settings…** | ⌘, | Preferences window. | [Settings window](toolkit-reports-and-dialogs.md#settings-window). |
+| **Settings…** | ⌘, | Preferences window. | [Settings window](Toolkit-Reports-and-Dialogs#settings-window). |
 | **Help** | → | Search embedded docs, Getting Started, Troubleshooting (v1.4.0+). | Help window or topic viewer; **Search Help…** is ⌘?. |
 | **Quit CloudUnhideWatcher** | ⌘Q | Exits and stops all monitoring. | Nothing. |
 
@@ -38,7 +38,7 @@ By default only a short note and **Enable Advanced iCloud Tools…** are shown. 
 
 | Item | Toolkit command | What it does | When finished |
 |------|-----------------|--------------|---------------|
-| **Diagnose iCloud Health…** | `diagnose` | Read-only: install, FDA, hidden roots/files, conflict folders, log contention. | [Result sheet](toolkit-reports-and-dialogs.md#result-sheet-after-diagnose-scan-apply-verify-report) + log file. |
+| **Diagnose iCloud Health…** | `diagnose` | Read-only: install, FDA, hidden roots/files, conflict folders, log contention. | [Result sheet](Toolkit-Reports-and-Dialogs#result-sheet-after-diagnose-scan-apply-verify-report) + log file. |
 | **Full Report (diagnose + scan)…** | `report` | Diagnose plus conflict-folder dry run in one log. | Result sheet + log file. |
 | *(separator)* | — | — | — |
 | **Scan Conflict Folders (dry run)…** | `scan` | Lists UNIQUE / IDENTICAL / DIFFERS; moves nothing. | Result sheet + log file. |
@@ -46,7 +46,7 @@ By default only a short note and **Enable Advanced iCloud Tools…** are shown. 
 | **Verify Conflict Folders…** | `verify` | Compares to last apply snapshot; flags **REGROWN** folders. | Result sheet + log file. |
 | **Resolve Conflicting Files…** | `resolve` | Interactive **DIFFERS** resolution. | In-app wizard (v1.4.0+) or Terminal fallback from Advanced path. |
 
-If another toolkit job is already running, you see **[Maintenance Busy](toolkit-reports-and-dialogs.md#maintenance-busy)** instead.
+If another toolkit job is already running, you see **[Maintenance Busy](Toolkit-Reports-and-Dialogs#maintenance-busy)** instead.
 
 Menu items run the bundled script inside the app bundle with `CUW_MAINTENANCE_FROM_APP=1` so diagnose does not false-fail “app not running.”
 
@@ -65,7 +65,7 @@ If no folders are saved in Settings, **Apply** and scan-style actions open an **
 
 ## Settings window
 
-Open via **Settings…** (⌘,). **Full reference:** [Settings](settings.md).
+Open via **Settings…** (⌘,). **Full reference:** [Settings](Settings-Reference).
 
 ![Settings — Monitoring and local folders](images/settings-window-monitoring-local.jpg)
 
@@ -77,10 +77,10 @@ Screenshots and button reference:
 
 | Topic | Link |
 |-------|------|
-| Scan / Diagnose result sheet | [Result sheet](toolkit-reports-and-dialogs.md#result-sheet-after-diagnose-scan-apply-verify-report) |
-| Maintenance Busy | [Maintenance Busy](toolkit-reports-and-dialogs.md#maintenance-busy) |
-| Resolve confirmation & Terminal | [Resolve dialogs](toolkit-reports-and-dialogs.md#resolve-conflicting-files--confirmation) |
-| Fictional sample log output | [Sample reports](toolkit-reports-and-dialogs.md#sample-toolkit-reports-fictional) |
+| Scan / Diagnose result sheet | [Result sheet](Toolkit-Reports-and-Dialogs#result-sheet-after-diagnose-scan-apply-verify-report) |
+| Maintenance Busy | [Maintenance Busy](Toolkit-Reports-and-Dialogs#maintenance-busy) |
+| Resolve confirmation & Terminal | [Resolve dialogs](Toolkit-Reports-and-Dialogs#resolve-conflicting-files--confirmation) |
+| Fictional sample log output | [Sample reports](Toolkit-Reports-and-Dialogs#sample-toolkit-reports-fictional) |
 
 ## Typical navigation paths
 
@@ -118,9 +118,9 @@ Screenshots and button reference:
 
 ## Related
 
-- [Toolkit Reports & Dialogs](toolkit-reports-and-dialogs.md) — screenshots, buttons, sample logs
-- [Operator Guide](operator-guide.md) — settings detail and eligibility policy
-- [iCloud Tools](icloud-tools.md) — toolkit commands and safety rules
-- [Local hidden files](local-hidden-files.md) — opt-in local assist and diagrams
-- [Getting Started](getting-started.md) — install and FDA
-- [Troubleshooting](troubleshooting.md) — re-hide and conflict workflows
+- [Toolkit Reports & Dialogs](Toolkit-Reports-and-Dialogs) — screenshots, buttons, sample logs
+- [Operator Guide](Operator-Guide) — settings detail and eligibility policy
+- [iCloud Tools](iCloud-Tools) — toolkit commands and safety rules
+- [Local hidden files](Local-Hidden-Files) — opt-in local assist and diagrams
+- [Getting Started](Getting-Started) — install and FDA
+- [Troubleshooting](Troubleshooting) — re-hide and conflict workflows

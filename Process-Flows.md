@@ -151,7 +151,7 @@ flowchart TB
 
 ## Local Hidden File Assist (v1.3.0+)
 
-Optional feature for **non-iCloud** folders. Off by default. See [Local hidden files](local-hidden-files.md) for full reference.
+Optional feature for **non-iCloud** folders. Off by default. See [Local hidden files](Local-Hidden-Files) for full reference.
 
 ### Activation and runtime merge
 
@@ -216,8 +216,8 @@ flowchart TD
 
 ## Related
 
-- [Architecture](architecture.md)
-- [Local hidden files](local-hidden-files.md)
-- [iCloud Tools](icloud-tools.md)
-- [Troubleshooting](troubleshooting.md)
-- [Getting Started](getting-started.md)
+- [Architecture](Architecture)
+- [Local hidden files](Local-Hidden-Files)
+- [iCloud Tools](iCloud-Tools)
+- [Troubleshooting](Troubleshooting)
+- [Getting Started](Getting-Started)

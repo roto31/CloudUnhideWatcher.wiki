@@ -54,9 +54,9 @@ flowchart LR
 
 ## Related
 
-- [Process Flows](process-flows.md)
-- [Local hidden files](local-hidden-files.md)
-- [Architecture](architecture.md)
-- [Getting Started](getting-started.md)
-- [Comparison guide](comparison.md)
-- [Troubleshooting](troubleshooting.md)
+- [Process Flows](Process-Flows)
+- [Local hidden files](Local-Hidden-Files)
+- [Architecture](Architecture)
+- [Getting Started](Getting-Started)
+- [Comparison guide](Comparison-Guide)
+- [Troubleshooting](Troubleshooting)

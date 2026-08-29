@@ -10,7 +10,7 @@ CloudUnhideWatcher bundles the **iCloud Conflict Toolkit** inside the app:
 └── merge_icloud_conflicts.sh    # legacy wrapper → scan / apply / verify
 ```
 
-For **local** folders outside iCloud Desktop/Documents, see [Local hidden files](local-hidden-files.md) (opt-in Settings toggle).
+For **local** folders outside iCloud Desktop/Documents, see [Local hidden files](Local-Hidden-Files) (opt-in Settings toggle).
 
 ## Repair vs Advanced
 
@@ -23,7 +23,7 @@ Advanced commands are **hidden by default**. Choose **Enable Advanced iCloud Too
 
 Run commands from the menu (**Repair**, **iCloud Tools** / **Local Tools**) or from Terminal.
 
-See [Menu Bar Navigation](navigation.md#icloud-tools-submenu) for screenshots of each menu item.
+See [Menu Bar Navigation](Menu-Bar-Navigation#icloud-tools-submenu) for screenshots of each menu item.
 
 ## Workflow diagram
 
@@ -117,6 +117,6 @@ bash "${SCRIPTS}/merge_icloud_conflicts.sh" --verify  # → verify
 
 ## Related
 
-- [Process Flows](process-flows.md)
-- [Troubleshooting](troubleshooting.md)
-- [Operator Guide](operator-guide.md)
+- [Process Flows](Process-Flows)
+- [Troubleshooting](Troubleshooting)
+- [Operator Guide](Operator-Guide)

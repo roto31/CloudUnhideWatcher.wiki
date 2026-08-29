@@ -2,7 +2,7 @@
 
 This page shows what you see after **menu maintenance actions**: confirmation dialogs, result sheets, error alerts, and log files under `~/Library/Logs/CloudUnhideWatcher/`.
 
-For the **Settings** window (monitoring toggles, debounce, local folders, logging, FDA, launch at login), see **[Settings Reference](settings.md)**.
+For the **Settings** window (monitoring toggles, debounce, local folders, logging, FDA, launch at login), see **[Settings Reference](Settings-Reference)**.
 
 All paths and host names in sample logs below are **fictional** (`alex`, `Alexs-MacBook-Pro`).
 
@@ -206,6 +206,6 @@ Snapshots from apply live in `~/.icloud_conflict_toolkit_state/` (not in Logs).
 
 ## Related
 
-- [Menu Bar Navigation](navigation.md) — every menu item and shortcut
-- [iCloud Tools](icloud-tools.md) — command reference and safety rules
-- [Troubleshooting](troubleshooting.md) — FDA, Automation, conflict workflows
+- [Menu Bar Navigation](Menu-Bar-Navigation) — every menu item and shortcut
+- [iCloud Tools](iCloud-Tools) — command reference and safety rules
+- [Troubleshooting](Troubleshooting) — FDA, Automation, conflict workflows

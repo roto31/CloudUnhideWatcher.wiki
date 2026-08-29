@@ -27,6 +27,6 @@ Honest comparison for operators deciding whether this app fits their workflow.
 
 ## Related documentation
 
-- [Getting Started](getting-started.md)
-- [iCloud Tools — Repair vs Advanced](icloud-tools.md#repair-vs-advanced)
-- [In-app Help](getting-started.md#in-app-help-)
+- [Getting Started](Getting-Started)
+- [iCloud Tools — Repair vs Advanced](iCloud-Tools#repair-vs-advanced)
+- [In-app Help](Getting-Started#in-app-help-)

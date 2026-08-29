@@ -60,7 +60,7 @@ flowchart TD
   Clear --> Pin
 ```
 
-Local folders join the FSEvents stream only when **Assist with local hidden files** and **Continuously monitor selected local folders** are both enabled in Settings. See [Local hidden files](local-hidden-files.md).
+Local folders join the FSEvents stream only when **Assist with local hidden files** and **Continuously monitor selected local folders** are both enabled in Settings. See [Local hidden files](Local-Hidden-Files).
 
 FSEvents fire on many change types, not only hidden-flag changes. The app rescans the watched trees rather than interpreting individual event flags — simple and robust for iCloud sync bursts.
 
@@ -103,7 +103,7 @@ Restored paths must be:
 
 ## Related
 
-- [Process Flows](process-flows.md)
-- [Local hidden files](local-hidden-files.md)
-- [Project Overview](project-overview.md)
-- [Operator Guide](operator-guide.md)
+- [Process Flows](Process-Flows)
+- [Local hidden files](Local-Hidden-Files)
+- [Project Overview](Project-Overview)
+- [Operator Guide](Operator-Guide)
