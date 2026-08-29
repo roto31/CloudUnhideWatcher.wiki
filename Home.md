@@ -10,7 +10,9 @@ User documentation for the **CloudUnhideWatcher** macOS application.
 |------|-------------|
 | [Getting Started](Getting-Started) | Install DMG, FDA, first launch |
 | [Menu Bar Navigation](Menu-Bar-Navigation) | Screenshots — main menu and iCloud Tools |
+| [Settings Reference](Settings-Reference) | Complete Settings window documentation |
 | [Toolkit Reports & Dialogs](Toolkit-Reports-and-Dialogs) | Result sheets, alerts, fictional sample logs |
+| [Operator Guide](Operator-Guide) | Menu bar, workflows, MDM |
 | [Operator Guide](Operator-Guide) | Settings, launch-at-login |
 | [iCloud Tools](iCloud-Tools) | Bundled diagnose and conflict-merge scripts |
 | [Local Hidden Files](Local-Hidden-Files) | Opt-in local folder assist (v1.3.0+) |
