@@ -1,1 +1,35 @@
-Welcome to the CloudUnhideWatcher wiki!
+# CloudUnhideWatcher — Documentation
+
+User documentation for the **CloudUnhideWatcher** macOS application.
+
+**Install:** [GitHub Releases](https://github.com/roto31/CloudUnhideWatcher/releases) — download `CloudUnhideWatcher-<version>-macos.dmg`.
+
+## Start here
+
+| Page | Description |
+|------|-------------|
+| [Getting Started](Getting-Started) | Install DMG, FDA, first launch |
+| [Operator Guide](Operator-Guide) | Menu bar, settings, launch-at-login |
+| [iCloud Tools](iCloud-Tools) | Bundled diagnose and conflict-merge scripts |
+| [Troubleshooting](Troubleshooting) | Re-hide loops, conflict folders, FDA |
+
+## Diagrams
+
+| Page | Description |
+|------|-------------|
+| [Process Flows](Process-Flows) | Restore pipeline, FDA, diagnose, conflict merge |
+
+## Reference
+
+| Page | Description |
+|------|-------------|
+| [Project Overview](Project-Overview) | Purpose and limitations |
+| [Architecture](Architecture) | App design and data flow |
+
+## Legal
+
+| Page | Description |
+|------|-------------|
+| [Proprietary Notice](Proprietary-Notice) | License terms |
+
+Repo docs mirror: [docs/](https://github.com/roto31/CloudUnhideWatcher/tree/main/docs) · [CHANGELOG](https://github.com/roto31/CloudUnhideWatcher/blob/main/CHANGELOG.md)
