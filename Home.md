@@ -1,8 +1,8 @@
-# CloudUnhideWatcher — Documentation
+# Resurrect — Documentation
 
-User documentation for the **CloudUnhideWatcher** macOS application.
+User documentation for the **Resurrect** macOS application.
 
-**Install:** [GitHub Releases](https://github.com/roto31/CloudUnhideWatcher/releases) — download `CloudUnhideWatcher-<version>-macos.dmg`.
+**Install:** [GitHub Releases](https://github.com/roto31/Resurrect/releases) — download `Resurrect-<version>-macos.dmg`.
 
 ## Start here
 
@@ -12,7 +12,7 @@ User documentation for the **CloudUnhideWatcher** macOS application.
 | [Menu Bar Navigation](Menu-Bar-Navigation) | Repair, Advanced iCloud Tools, Help submenu |
 | [Settings Reference](Settings-Reference) | Complete Settings window documentation |
 | [Toolkit Reports & Dialogs](Toolkit-Reports-and-Dialogs) | Result sheets, alerts, fictional sample logs |
-| [Operator Guide](Operator-Guide) | Menu bar, workflows, MDM (bundle ID `com.cloudunhidewatcher`) |
+| [Operator Guide](Operator-Guide) | Menu bar, workflows, MDM (bundle ID `com.resurrect`) |
 | [iCloud Tools](iCloud-Tools) | Repair vs Advanced; bundled conflict toolkit |
 | [Comparison Guide](Comparison-Guide) | vs similar tools — when to use / not use |
 | [Local Hidden Files](Local-Hidden-Files) | Opt-in local folder assist (v1.3.0+) |
@@ -37,4 +37,4 @@ User documentation for the **CloudUnhideWatcher** macOS application.
 |------|-------------|
 | [Proprietary Notice](Proprietary-Notice) | License terms |
 
-Repo docs mirror: [docs/](https://github.com/roto31/CloudUnhideWatcher/tree/main/docs) · [CHANGELOG](https://github.com/roto31/CloudUnhideWatcher/blob/main/CHANGELOG.md)
+Repo docs mirror: [docs/](https://github.com/roto31/Resurrect/tree/main/docs) · [CHANGELOG](https://github.com/roto31/Resurrect/blob/main/CHANGELOG.md)
