@@ -2,6 +2,7 @@
 
 ### Start
 - [Getting Started](Getting-Started)
+- [Menu Bar Navigation](Menu-Bar-Navigation)
 - [Operator Guide](Operator-Guide)
 - [iCloud Tools](iCloud-Tools)
 - [Troubleshooting](Troubleshooting)

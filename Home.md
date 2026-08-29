@@ -9,7 +9,8 @@ User documentation for the **CloudUnhideWatcher** macOS application.
 | Page | Description |
 |------|-------------|
 | [Getting Started](Getting-Started) | Install DMG, FDA, first launch |
-| [Operator Guide](Operator-Guide) | Menu bar, settings, launch-at-login |
+| [Menu Bar Navigation](Menu-Bar-Navigation) | Screenshots — main menu and iCloud Tools |
+| [Operator Guide](Operator-Guide) | Settings, launch-at-login |
 | [iCloud Tools](iCloud-Tools) | Bundled diagnose and conflict-merge scripts |
 | [Troubleshooting](Troubleshooting) | Re-hide loops, conflict folders, FDA |
 
