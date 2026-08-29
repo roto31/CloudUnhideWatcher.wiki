@@ -13,13 +13,14 @@ User documentation for the **CloudUnhideWatcher** macOS application.
 | [Toolkit Reports & Dialogs](Toolkit-Reports-and-Dialogs) | Result sheets, alerts, fictional sample logs |
 | [Operator Guide](Operator-Guide) | Settings, launch-at-login |
 | [iCloud Tools](iCloud-Tools) | Bundled diagnose and conflict-merge scripts |
+| [Local Hidden Files](Local-Hidden-Files) | Opt-in local folder assist (v1.3.0+) |
 | [Troubleshooting](Troubleshooting) | Re-hide loops, conflict folders, FDA |
 
 ## Diagrams
 
 | Page | Description |
 |------|-------------|
-| [Process Flows](Process-Flows) | Restore pipeline, FDA, diagnose, conflict merge |
+| [Process Flows](Process-Flows) | Restore pipeline, FDA, diagnose, conflict merge, **local assist** |
 
 ## Reference
 
