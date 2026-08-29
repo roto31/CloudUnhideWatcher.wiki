@@ -8,13 +8,13 @@ User documentation for the **CloudUnhideWatcher** macOS application.
 
 | Page | Description |
 |------|-------------|
-| [Getting Started](Getting-Started) | Install DMG, FDA, first launch |
-| [Menu Bar Navigation](Menu-Bar-Navigation) | Screenshots — main menu and iCloud Tools |
+| [Getting Started](Getting-Started) | Install DMG, FDA, first launch, in-app Help |
+| [Menu Bar Navigation](Menu-Bar-Navigation) | Repair, Advanced iCloud Tools, Help submenu |
 | [Settings Reference](Settings-Reference) | Complete Settings window documentation |
 | [Toolkit Reports & Dialogs](Toolkit-Reports-and-Dialogs) | Result sheets, alerts, fictional sample logs |
-| [Operator Guide](Operator-Guide) | Menu bar, workflows, MDM |
-| [Operator Guide](Operator-Guide) | Settings, launch-at-login |
-| [iCloud Tools](iCloud-Tools) | Bundled diagnose and conflict-merge scripts |
+| [Operator Guide](Operator-Guide) | Menu bar, workflows, MDM (bundle ID `com.cloudunhidewatcher`) |
+| [iCloud Tools](iCloud-Tools) | Repair vs Advanced; bundled conflict toolkit |
+| [Comparison Guide](Comparison-Guide) | vs similar tools — when to use / not use |
 | [Local Hidden Files](Local-Hidden-Files) | Opt-in local folder assist (v1.3.0+) |
 | [Troubleshooting](Troubleshooting) | Re-hide loops, conflict folders, FDA |
 
